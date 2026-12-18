@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": 1797634645347,
+    "who": "Mamá",
+    "createdByEmail": "mariamaguiar23@gmail.com",
+    "amount": 15990,
+    "date": "2026-12-18",
+    "desc": "Helados",
+    "cat": "Alimentación",
+    "img": "",
+    "updatedAt": "2026-12-18T22:57:25.347Z"
+  }
+]
