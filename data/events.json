@@ -7,7 +7,7 @@
     "start": "10:00",
     "end": "18:00",
     "routines": {
-      "dientes": true,
+      "dientes": false,
       "comida": true,
       "siesta": true,
       "bano": true,
@@ -17,8 +17,8 @@
     "foodDetail": "Hamburguesas",
     "napDetail": "",
     "notes": "Ensucio la  Ropa",
-    "updatedBy": "Mamá · 19:56",
-    "updatedAt": "2026-12-18T22:56:52.696Z"
+    "updatedBy": "Mamá · 20:10",
+    "updatedAt": "2026-12-18T23:10:30.621Z"
   },
   {
     "id": 1797635424871,
