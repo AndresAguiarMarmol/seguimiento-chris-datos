@@ -11,13 +11,13 @@
       "comida": true,
       "siesta": true,
       "bano": true,
-      "tareas": false,
+      "tareas": true,
       "meds": false
     },
     "foodDetail": "",
     "napDetail": "",
     "notes": "",
     "updatedBy": "Mamá · 19:55",
-    "updatedAt": "2026-12-18T22:55:43.429Z"
+    "updatedAt": "2026-12-18T22:55:47.507Z"
   }
 ]
