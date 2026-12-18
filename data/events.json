@@ -9,7 +9,7 @@
     "routines": {
       "dientes": true,
       "comida": true,
-      "siesta": false,
+      "siesta": true,
       "bano": false,
       "tareas": false,
       "meds": false
@@ -18,6 +18,6 @@
     "napDetail": "",
     "notes": "",
     "updatedBy": "Mamá · 19:55",
-    "updatedAt": "2026-12-18T22:55:40.665Z"
+    "updatedAt": "2026-12-18T22:55:42.547Z"
   }
 ]
