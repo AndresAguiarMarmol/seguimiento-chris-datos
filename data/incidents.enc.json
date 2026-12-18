@@ -1,1 +1,7 @@
-{}
+{
+  "version": 1,
+  "alg": "AES-GCM-256",
+  "salt": "dLcTPsQUKcZjvDyOSLJqOA==",
+  "iv": "M7YCE3/RJ7M1ZikK",
+  "ciphertext": "C9jjLX3NeiagHyudiZWSqz5+LJ43wUi8xgiQ7dkiIoXDypoSrEQK/dm/a9cHSSqJItEbevx1kgdwz54LJeM7Jx2HvhUjYpkUIxWD+uAYm9aU2v59//z4HYN4HI8zeA0Mfbp+mZyhHAFuAXv+3cK97oE0Cw9MFjvY6wk54faGJMuICd1wk9O/17A5T2P3SiCTBr72SGCsXStehV1BJOWZiiqQcrp5ktLFCwbjHHJiGi5CwdCTyuMkrJDT55M="
+}
