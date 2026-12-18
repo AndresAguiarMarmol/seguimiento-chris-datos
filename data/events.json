@@ -19,5 +19,26 @@
     "notes": "Ensucio la  Ropa",
     "updatedBy": "Mamá · 19:56",
     "updatedAt": "2026-12-18T22:56:52.696Z"
+  },
+  {
+    "id": 1797635424871,
+    "title": "Visita Papa",
+    "cat": "visita",
+    "date": "2026-12-18",
+    "start": "10:00",
+    "end": "18:00",
+    "routines": {
+      "dientes": false,
+      "comida": false,
+      "siesta": false,
+      "bano": false,
+      "tareas": false,
+      "meds": false
+    },
+    "foodDetail": "",
+    "napDetail": "",
+    "notes": "",
+    "updatedBy": "",
+    "updatedAt": "2026-12-18T23:10:24.871Z"
   }
 ]
