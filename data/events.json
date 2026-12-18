@@ -31,7 +31,7 @@
       "dientes": true,
       "comida": true,
       "siesta": true,
-      "bano": false,
+      "bano": true,
       "tareas": false,
       "meds": false
     },
@@ -39,6 +39,6 @@
     "napDetail": "16:00  a 18:00",
     "notes": "",
     "updatedBy": "Mamá · 20:11",
-    "updatedAt": "2026-12-18T23:11:13.049Z"
+    "updatedAt": "2026-12-18T23:11:17.871Z"
   }
 ]
