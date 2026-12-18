@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": 1,
+    "title": "Visita Papá (Marvin)",
+    "cat": "visita",
+    "date": "2026-12-17",
+    "start": "10:00",
+    "end": "18:00",
+    "routines": {
+      "dientes": true,
+      "comida": false,
+      "siesta": false,
+      "bano": false,
+      "tareas": false,
+      "meds": false
+    },
+    "foodDetail": "",
+    "napDetail": "",
+    "notes": "",
+    "updatedBy": "Mamá · 19:55",
+    "updatedAt": "2026-12-18T22:55:38.937Z"
+  }
+]
